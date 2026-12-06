@@ -1,0 +1,216 @@
+No,Manufacturer,CPU Name,Model Number,Rank,Antutu Score,GPU
+1,Qualcomm,Snapdragon 8 Elite Gen 5,SM8850,100,4132403,Adreno 840
+2,MediaTek,Dimensity 9500,MT6993,99,4011932,Mali G1-Ultra
+3,MediaTek,Dimensity 8400 Ultra,MT6899H,94,1881295,Immortalis G720
+4,Samsung,Exynos 2500,s5e9955,93,1777598,Xclipse 950
+215,Qualcomm,Snapdragon 8 Gen 5,SM8845,93,1779541,Adreno 829
+5,Google,Tensor G5,Tensor G5,88,1291252,Imagination Tech DXT 48-1536
+6,Qualcomm,Snapdragon 7 Gen 4,SM7750,82,1077092,Adreno 722
+7,Qualcomm,Snapdragon 7s Gen 4,SM7635,81,1047462,Adreno 710
+8,Qualcomm,Snapdragon 8 Elite,SM8750,98,1709461,Adreno 830
+9,MediaTek,Dimensity 9400,MT6991,98,1701249,Immortalis G925
+10,MediaTek,Dimensity 9300+,MT6989,93,1336338,Immortalis G720
+11,Qualcomm,Snapdragon 8s Gen 4,SM8735,93,1324885,Adreno 825
+12,MediaTek,Dimensity 9300,MT6989,92,1314553,Immortalis G720
+13,Qualcomm,Snapdragon 8 Gen 3,SM8650,93,1272265,Adreno 750
+14,Samsung,Exynos 2400,Exynos 2400,86,1068003,Xclipse 940
+15,Qualcomm,Snapdragon 8 Gen 2,SM8550,81,991506,Adreno 740
+16,MediaTek,Dimensity 9200+,MT6985,79,918698,Mali G715
+17,MediaTek,Dimensity 9200,MT6985,79,883658,Mali G715
+18,MediaTek,Dimensity 8400 Ultra,MT6899,78,882563,Immortalis G720
+19,Qualcomm,Snapdragon 8s Gen 3,SM8635,77,876754,Adreno 735
+20,Google,Tensor G4,Tensor G4,70,863530,Mali G715
+21,Qualcomm,Snapdragon 7+ Gen 3,SM7675,75,859609,Adreno 732
+22,Google,Tensor G3,Tensor G3,66,841275,Mali G715
+23,Qualcomm,Snapdragon 8+ Gen 1,SM8475,70,836893,Adreno 730
+24,MediaTek,Dimensity 8300 Ultra,MT6980,70,800238,Mali G615
+25,Qualcomm,Snapdragon 8 Gen 1,SM8450,65,717535,Adreno 730
+26,Qualcomm,Snapdragon 7+ Gen 2,SM7475,62,684721,Adreno 725
+27,MediaTek,Dimensity 9000+,MT8798,65,679956,Mali G710
+28,MediaTek,Dimensity 9000,MT6983,61,655239,Mali G710
+29,Samsung,Exynos 2200,Exynos 2200,62,641078,Xclipse 920
+30,MediaTek,Dimensity 8250,MT6896,56,568688,Mali G610
+31,Qualcomm,Snapdragon 7 Gen 3,SM7550,50,523603,Adreno 720
+32,Qualcomm,Snapdragon 888+,SM8350-AC,57,517431,Adreno 660
+33,MediaTek,Dimensity 8200,MT6896,54,513284,Mali G610
+34,Qualcomm,Snapdragon 888,SM8350,56,513249,Adreno 660
+35,MediaTek,Dimensity 8100 Max,MT6895,54,480776,Mali G610
+36,HiSilicon,Kirin 9010,Kirin 9010,52,474081,Maleoon 910
+37,HiSilicon,Kirin 9000,Kirin 9000,54,473805,Mali G78
+38,Google,Tensor G2,Tensor G2,56,462394,Mali G710
+39,Qualcomm,Snapdragon 7s Gen 3,SM7635,48,456393,Adreno 810
+40,MediaTek,Dimensity 8100,MT6895,51,453448,Mali G610
+41,HiSilicon,Kirin 9000E,Kirin 9000E,51,450696,Mali G78
+42,Qualcomm,Snapdragon 870,SM8250-AC,51,449962,Adreno 650
+43,Qualcomm,Snapdragon 865,SM8250,47,449678,Adreno 650
+44,MediaTek,Dimensity 8050,MT6893,47,436865,Mali G77
+45,Samsung,Exynos 2100,Exynos 2100,53,433131,Mali G78
+46,Google,Tensor,Tensor,55,431257,Mali G78
+47,Qualcomm,Snapdragon 865+,SM8250-AB,48,425727,Adreno 650
+48,MediaTek,Dimensity 7200 Ultra,MT6985,48,420842,Mali G610
+49,MediaTek,Dimensity 1300,MT6893,48,418178,Mali G77
+50,MediaTek,Dimensity 7200,MT6886,48,416283,Mali G610
+51,HiSilicon,Kirin 9010E,Kirin 9010E,47,413548,Maleoon 910
+52,MediaTek,Dimensity 1200,MT6893,47,412258,Mali G77
+53,HiSilicon,Kirin 9010L,Kirin 9010L,46,411375,Maleoon 910
+54,MediaTek,Dimensity 8020,MT6891,48,404119,Mali G77
+55,MediaTek,Dimensity 8000,MT6895,50,401442,Mali G610
+56,MediaTek,Dimensity 1100,MT6891,48,398782,Mali G77
+57,Samsung,Exynos 1080,Exynos 1080,43,397657,Mali G78
+58,Qualcomm,Snapdragon 7 Gen 1,SM7450,44,394463,Adreno 644
+59,Samsung,Exynos 1480,Exynos 1480,47,390940,Xclipse 530
+60,HiSilicon,Kirin 9000S1,Kirin 9000S1,44,389040,Maleoon 910
+61,Qualcomm,Snapdragon 780G,SM7350-AB,43,367085,Adreno 642
+62,Samsung,Exynos 990,Exynos 990,44,361006,Mali G77
+63,Qualcomm,Snapdragon 778G,SM7325,42,357784,Adreno 642
+64,MediaTek,Dimensity 7300X,Unknown,42,355949,Mali G615
+65,MediaTek,Dimensity 1000+,MT6889,43,350777,Mali G77
+66,Qualcomm,Snapdragon 782G,SM7325,44,349730,Adreno 642
+67,MediaTek,Dimensity 7300 Ultra,MT6878,45,348840,Mali G615
+68,Qualcomm,Snapdragon 855+,SM8150P,43,348746,Adreno 640
+69,Qualcomm,Snapdragon 778G+,SM7325-AE,43,348282,Adreno 642
+70,Qualcomm,Snapdragon 855,SM8150,42,347335,Adreno 640
+71,MediaTek,Dimensity 7300,MT6878,45,344947,Mali G615
+72,Qualcomm,Snapdragon 860,SM8150,43,333770,Adreno 640
+73,Samsung,Exynos 1380,Exynos 1380,41,320202,Mali G68
+74,MediaTek,Dimensity 1000L,MT6885Z,41,320063,Mali G77
+75,Samsung,Exynos 1380,Exynos 1380,41,317644,Mali G68
+76,Samsung,Exynos 9825,Exynos 9825,40,314873,Mali G76
+77,Qualcomm,Snapdragon 7s Gen 2,SM7435,42,314501,Adreno 710
+78,HiSilicon,Kirin 990,Kirin 990,44,313835,Mali G76
+79,Samsung,Exynos 9820,Exynos 9820,39,310509,Mali G76
+80,HiSilicon,Kirin 990E,Kirin 990E,39,304534,Mali G76
+81,Qualcomm,Snapdragon 6 Gen 1,SM6450,40,291832,Adreno 710
+82,HiSilicon,Kirin 8000,Kirin 8000,37,277877,Mali G610
+83,MediaTek,Dimensity 7050,MT6877,41,271297,Mali G68
+84,HiSilicon,Kirin 980,Kirin 980,38,268742,Mali G76
+85,MediaTek,Dimensity 820,MT6896,37,262039,Mali G57
+86,HiSilicon,Kirin 985,Kirin 985,37,260258,Mali G77
+87,MediaTek,Dimensity 1080,MT6877,40,258516,Mali G68
+88,Unisoc,Spreadtrum T820,Spreadtrum T820,35,253814,Mali G57
+89,Unisoc,Spreadtrum T770,Spreadtrum T770,35,252801,Mali G57
+90,MediaTek,Dimensity 7030,MT6879,40,250239,Mali G610
+91,Samsung,Exynos 1280,Exynos 1280,35,247487,Mali G68
+92,MediaTek,Dimensity 900,MT6877,37,247013,Mali G68
+93,HiSilicon,Kirin 820 5G,Kirin 820 5G,36,242684,Mali G52
+94,MediaTek,Dimensity 1050,MT6879,37,238487,Mali G610
+95,Qualcomm,Snapdragon 768G,SM7250-AC,36,237631,Adreno 620
+96,MediaTek,Dimensity 7025,MT6855V,38,235840,Mali G57
+97,Samsung,Exynos 1280,Exynos 1280,35,234246,Mali G68
+98,MediaTek,Dimensity 7020,MT6855,37,229931,Mali G57
+99,MediaTek,Dimensity 930,MT6855,38,229907,Mali G77
+100,Samsung,Exynos 9810,Exynos 9810,32,228676,Mali G72
+101,Qualcomm,Snapdragon 695,SM6375,35,224235,Adreno 619
+102,Unisoc,Spreadtrum T760,Spreadtrum T760,34,222273,Mali G57
+103,Samsung,Exynos 980,Exynos 980,34,219732,Mali G76
+104,Qualcomm,Snapdragon 765G,SM7250-AB,33,218031,Adreno 620
+105,Qualcomm,Snapdragon 750G,SM7225,33,213974,Adreno 619
+106,MediaTek,Dimensity 800U,MT6853T,33,212743,Mali G57
+107,Qualcomm,Snapdragon 4 Gen 1,SM4375,34,210668,Adreno 619
+108,MediaTek,Dimensity 810,MT6895Z,34,204536,Mali G57
+109,Samsung,Exynos 1330,Exynos 1330,36,204304,Mali G68
+110,MediaTek,Dimensity 6300,MT6835T,34,201879,Mali G57
+111,MediaTek,Dimensity 800,MT6873,34,199951,Mali G57
+112,HiSilicon,Kirin 810,Kirin 810,33,198649,Mali G52
+113,MediaTek,Dimensity 6080,MT6895Z,35,198170,Mali G57
+114,Qualcomm,Snapdragon 4 Gen 2,SM4450,36,196893,Adreno 613
+115,MediaTek,Dimensity 6100+,MT6835,33,196837,Mali G57
+116,MediaTek,Helio G100,MT6789H,34,195720,Mali G57
+117,MediaTek,Helio G100 Ultra,MT6789H,34,196230,Mali G57
+118,MediaTek,Helio G99,MT6789,33,194891,Mali G57
+119,MediaTek,Helio G95,MT6785V,30,193806,Mali G76
+120,Qualcomm,Snapdragon 720G,SM7125,33,193760,Adreno 618
+121,Qualcomm,Snapdragon 732G,SM7150,33,190226,Adreno 618
+122,Qualcomm,Snapdragon 730G,SM7150,32,190171,Adreno 618
+123,Unisoc,Spreadtrum T765,Spreadtrum T765,32,187679,Mali G57
+124,Samsung,Exynos 880,Exynos 880,32,184734,Mali G76
+125,Qualcomm,Snapdragon 480+,SM4350-AC,33,184063,Adreno 619
+126,Qualcomm,Snapdragon 845,SDM845,34,183445,Adreno 630
+127,Qualcomm,Snapdragon 480,SM4350,29,183392,Adreno 619
+128,Unisoc,Spreadtrum T750,Spreadtrum T750,28,182846,Mali G57
+129,Qualcomm,Snapdragon 835,MSM8998,29,181621,Adreno 540
+130,MediaTek,Dimensity 6020,MT6833,33,181262,Mali G57
+131,MediaTek,Helio G90T,MT6785V,30,180435,Mali G76
+132,MediaTek,Dimensity 720,MT6853V,33,179169,Mali G57
+133,MediaTek,Dimensity 700,MT6833,32,178411,Mali G57
+134,Qualcomm,Snapdragon 4s Gen 2,SM4635,33,170418,Adreno 610
+135,MediaTek,Helio G96,MT6781,30,169949,Mali G57
+136,Qualcomm,Snapdragon 690,SM6350,28,169587,Adreno 619
+137,HiSilicon,Kirin 970,Kirin 970,28,155813,Mali G72
+138,Qualcomm,Snapdragon 712,SDM712,29,152892,Adreno 616
+139,Samsung,Exynos 8895,Exynos 8895,28,152401,Mali G71
+140,Qualcomm,Snapdragon 675,SM6150,28,144761,Adreno 612
+141,Qualcomm,Snapdragon 710,SDM710,27,143252,Adreno 616
+142,Unisoc,Spreadtrum T710,Spreadtrum T710,25,141123,Mali G57
+143,Unisoc,Spreadtrum T7510,Spreadtrum T7510,23,138326,PowerVR GM9446
+144,Unisoc,Spreadtrum T618,Spreadtrum T618,23,134222,Mali G52
+145,Qualcomm,Snapdragon 821,MSM8996,23,132580,Adreno 530
+146,Qualcomm,Snapdragon 680,SM6225,29,132349,Adreno 610
+147,MediaTek,Helio X30,MT6799,24,132180,PowerVR 7XTP
+148,Unisoc,Spreadtrum T700,Spreadtrum T700,23,130249,Mali G52
+149,HiSilicon,Kirin 960,Kirin 960,23,128620,Mali G71
+150,Qualcomm,Snapdragon 670,SDM670,26,126625,Adreno 615
+151,MediaTek,Helio G88,MT6769H,25,121694,Mali G52
+152,MediaTek,Helio P90,MT6779V,26,118431,PowerVR GM9446
+153,Qualcomm,Snapdragon 820,MSM8996,21,118341,Adreno 530
+154,MediaTek,Helio P70,MT6771V,23,116809,Mali G72
+155,HiSilicon,Kirin 710A,Kirin 710A,23,116418,Mali G51
+156,Unisoc,Spreadtrum T610,Spreadtrum T610,22,116214,Mali G52
+157,MediaTek,Helio G85,MT6769Z,25,115535,Mali G52
+158,Samsung,Exynos 9611,Exynos 9611,25,114700,Mali G72
+159,MediaTek,Helio G80,MT6769T,25,113959,Mali G52
+160,Qualcomm,Snapdragon 660,SDM660,22,113739,Adreno 512
+161,Samsung,Exynos 8890,Exynos 8890,23,112301,Mali T880
+162,Unisoc,Spreadtrum T616,Spreadtrum T616,22,109892,Mali G57
+163,Unisoc,Spreadtrum T612,Spreadtrum T612,21,109801,Mali G57
+164,Samsung,Exynos 7420,Exynos 7420,23,107826,Mali T760
+165,MediaTek,Helio P65,MT6768,24,107804,Mali G52
+166,Qualcomm,Snapdragon 662,SM6115,25,107401,Adreno 610
+167,HiSilicon,Kirin 710,Kirin 710,23,107071,Mali G51
+168,Qualcomm,Snapdragon 665,SM6125,25,106494,Adreno 610
+169,MediaTek,Helio G70,MT6769V,25,103069,Mali G52
+170,Samsung,Exynos 9610,Exynos 9610,23,97997,Mali G72
+171,Unisoc,Spreadtrum T606,Spreadtrum T606,21,97644,Mali G57
+172,Qualcomm,Snapdragon 636,SDM636,21,96999,Adreno 509
+173,MediaTek,Helio P60,MT6771,22,95049,Mali G72
+174,HiSilicon,Kirin 950,Kirin 950,23,92650,Mali T880
+175,Qualcomm,Snapdragon 460,SM4250,23,88002,Adreno 610
+176,Qualcomm,Snapdragon 630,SDM630,22,82826,Adreno 508
+177,Qualcomm,Snapdragon 626,MSM8953 Pro,21,79641,Adreno 506
+178,Samsung,Exynos 7885,Exynos 7885,20,79612,Mali G71
+179,Qualcomm,Snapdragon 653,MSM8976SG,20,76952,Adreno 510
+180,MediaTek,Helio P25,MT6757CD,20,74803,Mali T880
+181,Qualcomm,Snapdragon 632,SDM632,22,73300,Adreno 506
+182,Samsung,Exynos 7872,Exynos 7872,21,72907,Mali G71
+183,Qualcomm,Snapdragon 652,MSM8976,20,71841,Adreno 510
+184,Qualcomm,Snapdragon 808,MSM8992,22,71432,Adreno 418
+185,Unisoc,Spreadtrum T310,Spreadtrum T310,20,70486,PowerVR GE8300
+186,MediaTek,Helio G37,MT6765,22,70416,PowerVR GE8320
+187,Samsung,Exynos 850,Exynos 850,23,67786,Mali G52
+188,Unisoc,Spreadtrum T603,Spreadtrum T603,20,66880,Mali G57
+189,Samsung,Exynos 7904,Exynos 7904,21,66673,Mali G71
+190,MediaTek,Helio P20,MT6757,22,65389,Mali T880
+191,MediaTek,Helio G36,MT6765,22,65191,PowerVR GE8320
+192,Qualcomm,Snapdragon 650,MSM8956,23,64414,Adreno 510
+193,Unisoc,Spreadtrum SC9863A,Spreadtrum SC9863A,21,60104,PowerVR GE8322
+194,MediaTek,Helio G35,MT6765,22,58853,PowerVR GE8320
+195,Samsung,Exynos 7880,Exynos 7880,22,58403,Mali T830
+196,Qualcomm,Snapdragon 810,MSM8994,22,58338,Adreno 430
+197,MediaTek,Helio X20,MT6797,21,54852,Mali T880
+198,MediaTek,Helio G25,MT6762G,21,54609,PowerVR GE8320
+199,Qualcomm,Snapdragon 625,MSM8953,21,54314,Adreno 506
+200,MediaTek,Helio P23,MT6763,20,53380,Mali G71
+201,Qualcomm,Snapdragon 439,SDM439,20,52503,Adreno 505
+202,MediaTek,Helio P35,MT6765,22,50372,PowerVR GE8320
+203,Qualcomm,Snapdragon 450,SDM450,20,47751,Adreno 506
+204,MediaTek,Helio P22,MT6762,20,46851,PowerVR GE8320
+205,Samsung,Exynos 7580,Exynos 7580,18,41847,Mali T720
+206,Samsung,Exynos 7870,Exynos 7870,18,40998,Mali T830
+207,Qualcomm,Snapdragon 617,MSM8952,17,40174,Adreno 405
+208,Qualcomm,Snapdragon 435,MSM8940,15,36900,Adreno 505
+209,MediaTek,Helio P10,MT6755,15,36372,Mali T860
+210,MediaTek,Helio A22,MT6762V,15,35696,PowerVR GE8300
+211,Qualcomm,Snapdragon 430,MSM8937,14,34599,Adreno 505
+212,MediaTek,MT6750,MT6750,10,30814,Mali T860
+213,Samsung,Exynos 7570,Exynos 7570,10,28741,Mali T720
+214,Qualcomm,Snapdragon 425,MSM8917,10,25673,Adreno 308
